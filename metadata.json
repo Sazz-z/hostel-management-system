@@ -1,0 +1,6 @@
+{
+  "name": "DormDesk — Smart Hostel Management System",
+  "description": "Complete Hostel Management System with dedicated Owner/Admin and Student portals for rooms, real-time bed allocations, rent billing, online payments, PDF invoices, complaints, queries, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
